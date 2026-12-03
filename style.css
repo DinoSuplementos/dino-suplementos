@@ -1,70 +1,111 @@
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial,sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
 }
 
 body{
-background:#111;
-color:white;
+    background:#0f0f0f;
+    color:white;
 }
 
+/* HEADER */
+
 header{
-background:#181818;
-padding:20px;
-display:flex;
-justify-content:space-between;
-align-items:center;
-border-bottom:3px solid #8FD14F;
+    background:#181818;
+    border-bottom:3px solid #8FD14F;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:20px 30px;
 }
 
 header h1{
-color:#8FD14F;
+    color:#8FD14F;
+    font-size:36px;
+    font-weight:bold;
 }
 
 header a{
-background:#8FD14F;
-color:black;
-padding:10px 20px;
-text-decoration:none;
-border-radius:10px;
-font-weight:bold;
+    background:#8FD14F;
+    color:black;
+    text-decoration:none;
+
+    padding:14px 24px;
+
+    border-radius:12px;
+
+    font-weight:bold;
 }
 
+/* HERO */
+
 .hero{
-padding:80px 20px;
-text-align:center;
+    padding:80px 20px;
+    text-align:center;
 }
 
 .hero h2{
-font-size:48px;
-color:#8FD14F;
-margin-bottom:20px;
+    color:#8FD14F;
+    font-size:72px;
+    margin-bottom:25px;
 }
 
 .hero p{
-font-size:20px;
-max-width:700px;
-margin:auto;
+    font-size:22px;
+    max-width:900px;
+    margin:auto;
 }
 
-.categorias,
+/* CATEGORIAS */
+
+.categorias{
+    padding:40px 30px;
+}
+
+.categorias h2{
+    color:#8FD14F;
+    font-size:26px;
+    margin-bottom:20px;
+}
+
+.categorias div{
+    background:#181818;
+
+    padding:25px;
+
+    margin-bottom:15px;
+
+    border-radius:15px;
+
+    border:1px solid #333;
+
+    font-size:18px;
+}
+
+/* DESTACADOS */
+
 .destacados{
-padding:40px 20px;
+    padding:40px 30px;
 }
 
-.categorias h2,
 .destacados h2{
-color:#8FD14F;
-margin-bottom:20px;
+    color:#8FD14F;
+    font-size:26px;
+    margin-bottom:20px;
 }
 
-.categorias div,
 .destacados div{
-background:#1A1A1A;
-padding:20px;
-margin-bottom:10px;
-border-radius:10px;
-border:1px solid #333;
+    background:#181818;
+
+    padding:25px;
+
+    margin-bottom:15px;
+
+    border-radius:15px;
+
+    border:1px solid #333;
 }
