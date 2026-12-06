@@ -51,7 +51,7 @@ header{
 
     gap:50px;
 
-    padding:80px 40px;
+    padding:40px 40px 20px;
 }
 
 .hero-texto{
@@ -202,7 +202,7 @@ footer p{
     flex-wrap:wrap;
     justify-content:center;
     gap:15px;
-    padding:20px 40px 50px;
+    padding:0px 40px 10px;
 }
 
 .filtros button{
