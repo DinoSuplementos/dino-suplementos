@@ -49,7 +49,7 @@ header{
     justify-content:center;
     align-items:center;
 
-    gap:80px;
+    gap:50px;
 
     padding:80px 40px;
 }
@@ -59,7 +59,7 @@ header{
 }
 
 .hero-texto h2{
-    font-size:52px;
+    font-size:58px;
     color:#8FD14F;
     line-height:1.1;
     margin-bottom:20px;
@@ -196,4 +196,21 @@ footer p{
 .hero-imagen img{
     width:180px;
 }
+}
+.filtros{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+    padding:20px 40px 50px;
+}
+
+.filtros button{
+    background:#181818;
+    color:#8FD14F;
+    border:1px solid #8FD14F;
+    padding:12px 20px;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
 }
