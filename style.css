@@ -333,7 +333,6 @@ header{
     grid-template-columns:1fr;
 }
 
-}
 .buscador{
     display:flex;
     justify-content:center;
@@ -343,10 +342,14 @@ header{
 .buscador input{
     width:100%;
     max-width:500px;
+
     padding:15px;
-    border-radius:12px;
+
     border:none;
+    border-radius:10px;
+
     background:#1a1a1a;
     color:white;
+
     font-size:16px;
 }
