@@ -196,12 +196,13 @@ footer p{
 .hero-imagen img{
     width:180px;
 }
+}
 .filtros{
     display:flex;
     flex-wrap:wrap;
     justify-content:center;
     gap:15px;
-    padding:5px 40px 5px;
+    padding:20px 40px 50px;
 }
 
 .filtros button{
@@ -335,7 +336,7 @@ header{
 .buscador{
     display:flex;
     justify-content:center;
-    padding:5px 40px 15px;
+    padding:20px 40px;
 }
 
 .buscador input{
