@@ -1,40 +1,27 @@
 const botones = document.querySelectorAll(".filtros button");
 const tarjetas = document.querySelectorAll(".card");
 
-botones.forEach(boton => {
+botones.forEach((boton) => {
 
     boton.addEventListener("click", () => {
 
-        const categoria = boton.textContent.toLowerCase();
+        const categoria = boton.dataset.cat;
 
-        tarjetas.forEach(card => {
+        tarjetas.forEach((card) => {
 
-            const texto = card.innerText.toLowerCase();
-
-            if (
-                categoria.includes("creatinas") &&
-                texto.includes("creatina")
-            ) {
+            if (categoria === "todos") {
                 card.style.display = "block";
+                return;
             }
 
-            else if (
-                categoria.includes("proteínas") &&
-                (
-                    texto.includes("whey") ||
-                    texto.includes("proteína") ||
-                    texto.includes("truemade")
-                )
-            ) {
+            if (card.classList.contains(categoria)) {
                 card.style.display = "block";
+            } else {
+                card.style.display = "none";
             }
 
-            else if (
-                categoria.includes("pre workout") &&
-                (
-                    texto.includes("v8") ||
-                    texto.includes("óxido") ||
-                    texto.includes("cafeína")
-                )
-            ) {
-                card.style.display = "
+        });
+
+    });
+
+});
