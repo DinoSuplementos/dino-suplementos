@@ -2,7 +2,7 @@
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Arial, sans-serif;
+    font-family:Arial,sans-serif;
 }
 
 body{
@@ -13,111 +13,45 @@ body{
 /* HEADER */
 
 header{
-    background:#181818;
-    border-bottom:3px solid #8FD14F;
-
     display:flex;
-    align-items:center;
     justify-content:space-between;
+    align-items:center;
 
-    padding:20px 30px;
+    padding:20px 40px;
+
+    background:#181818;
+
+    border-bottom:2px solid #8FD14F;
+
+    position:sticky;
+    top:0;
+    z-index:100;
 }
 
-header h1{
+.marca h1{
     color:#8FD14F;
     font-size:36px;
-    font-weight:bold;
 }
 
-header a{
+.whatsapp{
     background:#8FD14F;
-    color:black;
+    color:#000;
     text-decoration:none;
-
-    padding:14px 24px;
-
-    border-radius:12px;
-
+    padding:12px 22px;
+    border-radius:10px;
     font-weight:bold;
 }
 
 /* HERO */
 
 .hero{
-    padding:80px 20px;
-    text-align:center;
-}
-
-.hero h2{
-    color:#8FD14F;
-    font-size:72px;
-    margin-bottom:25px;
-}
-
-.hero p{
-    font-size:22px;
-    max-width:900px;
-    margin:auto;
-}
-
-/* CATEGORIAS */
-
-.categorias{
-    padding:40px 30px;
-}
-
-.categorias h2{
-    color:#8FD14F;
-    font-size:26px;
-    margin-bottom:20px;
-}
-
-.categorias div{
-    background:#181818;
-
-    padding:25px;
-
-    margin-bottom:15px;
-
-    border-radius:15px;
-
-    border:1px solid #333;
-
-    font-size:18px;
-}
-
-/* DESTACADOS */
-
-.destacados{
-    padding:40px 30px;
-}
-
-.destacados h2{
-    color:#8FD14F;
-    font-size:26px;
-    margin-bottom:20px;
-}
-
-.destacados div{
-    background:#181818;
-
-    padding:25px;
-
-    margin-bottom:15px;
-
-    border-radius:15px;
-
-    border:1px solid #333;
-}
-.hero{
     display:flex;
-    align-items:center;
     justify-content:center;
+    align-items:center;
+
     gap:80px;
 
     padding:80px 40px;
-
-    min-height:70vh;
 }
 
 .hero-texto{
@@ -125,9 +59,10 @@ header a{
 }
 
 .hero-texto h2{
-    font-size:70px;
+    font-size:64px;
+    color:#8FD14F;
     line-height:1.1;
-    margin-bottom:25px;
+    margin-bottom:20px;
 }
 
 .hero-texto p{
@@ -135,35 +70,48 @@ header a{
     margin-bottom:30px;
 }
 
-.hero-imagen img{
-    width:280px;
-}
-
 .boton-principal{
     display:inline-block;
-
     background:#8FD14F;
     color:black;
-
     text-decoration:none;
-
     padding:15px 30px;
-
     border-radius:12px;
-
     font-weight:bold;
 }
+
+.hero-imagen img{
+    width:240px;
+}
+
+/* SECCIONES */
+
+.destacados,
+.categorias{
+    padding:60px 40px;
+}
+
+.destacados h2,
+.categorias h2{
+    color:#8FD14F;
+    margin-bottom:25px;
+    font-size:32px;
+}
+
+/* CATALOGO */
+
 .catalogo{
     display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:30px;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
 }
 
 .card{
-    background:#181818;
-    border-radius:15px;
+    background:#1a1a1a;
+    border-radius:16px;
     padding:20px;
     text-align:center;
+    border:1px solid #2b2b2b;
 }
 
 .card img{
@@ -175,12 +123,15 @@ header a{
 }
 
 .card h3{
-    margin:15px 0;
+    margin-top:15px;
+    margin-bottom:10px;
     color:#8FD14F;
 }
 
 .card p{
-    margin-bottom:20px;
+    font-size:14px;
+    margin-bottom:15px;
+    min-height:55px;
 }
 
 .card a{
@@ -188,7 +139,59 @@ header a{
     background:#8FD14F;
     color:black;
     text-decoration:none;
-    padding:12px 20px;
+    padding:10px 18px;
     border-radius:10px;
     font-weight:bold;
+}
+
+/* CATEGORIAS */
+
+.categoria-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.categoria-grid div{
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+    background:#181818;
+    padding:40px;
+    text-align:center;
+    border-top:2px solid #8FD14F;
+}
+
+footer h3{
+    color:#8FD14F;
+    margin-bottom:10px;
+}
+
+footer p{
+    margin-bottom:8px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-texto h2{
+    font-size:42px;
+}
+
+.hero-imagen img{
+    width:180px;
+}
 }
