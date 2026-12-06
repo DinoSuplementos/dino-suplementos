@@ -201,7 +201,7 @@ footer p{
     flex-wrap:wrap;
     justify-content:center;
     gap:15px;
-    padding:20px 40px 50px;
+    padding:5px 40px 5px;
 }
 
 .filtros button{
@@ -335,7 +335,7 @@ header{
 .buscador{
     display:flex;
     justify-content:center;
-    padding:5px 40px 20px;
+    padding:5px 40px 15px;
 }
 
 .buscador input{
